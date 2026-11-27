@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090817">
+  <title>El Oráculo — ESCAPARATE 360°</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="page">
+    <header>
+      <div class="kicker">JOCOBU</div>
+      <div class="kicker">ESCAPARATE 360° PRESENTA</div>
+      <h1>EL <span>ORÁCULO</span><br>DEL DISEÑO</h1>
+      <p class="subtitle">Una esfera. Cuatro estaciones. Verdades que no esperabas.</p>
+      <div class="stations">
+        <span class="station">
+          <i class="pink"></i>
+          01 IMPACT LAB
+        </span>
+        <span class="station"><i class="orange"></i>02 VISUAL ART</span>
+        <span class="station"><i class="cyan"></i>03 MOTION LAB</span>
+        <span class="station"><i class="purple"></i>04 DIGITAL PULSE</span>
+      </div>
+    </header>
+
+    <section class="stage" aria-label="Oráculo interactivo">
+      <p class="instruction">Concéntrate… y consulta tu destino</p>
+      <div class="orb-wrap">
+        <button class="orb" id="orb" aria-label="Tocar la bola de cristal para recibir un mensaje">
+          <span class="core"></span><span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span
+            class="spark s4"></span>
+        </button>
+      </div>
+      <p class="hint">TOCA LA ESFERA PARA DESCUBRIR LO QUE EL UNIVERSO SABE DE TI</p>
+
+      <div class="result empty" id="result" aria-live="polite">
+        <div class="type">Tu destino te está esperando</div>
+        <p class="phrase">¿Te atreves a descubrirlo?</p>
+        <div class="station-name">Toca la bola de cristal</div>
+      </div>
+      <div class="actions">
+        <button class="primary" id="another">REVELAR MI FACTO</button>
+        <button class="secondary" id="answer" hidden>ME ATREVO A RESPONDER</button>
+        <button class="secondary" id="pass" hidden>MEJOR NO SABER</button>
+        <button class="secondary" id="reset">VOLVER AL ORÁCULO</button>
+      </div>
+      <div class="response" id="response" aria-live="polite"></div>
+    </section>
+    <footer>ESCAPARATE 360° · EL DISEÑO TAMBIÉN TIENE ALGO QUE DECIR</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+services:
+  oraculo:
+    build: .
+    image: oraculo:latest
+    container_name: oraculo
+    ports:
+      - "8360:80" # cambia 8360 si ese puerto ya está ocupado en el NAS
+    restart: unless-stopped
