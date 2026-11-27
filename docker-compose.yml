@@ -6,3 +6,10 @@ services:
     ports:
       - "8360:80" # cambia 8360 si ese puerto ya está ocupado en el NAS
     restart: unless-stopped
+    networks:
+      - tunel
+
+networks:
+  tunel:
+    external: true
+    name: luminia_default # red compartida con cloudflared
